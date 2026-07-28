@@ -3,6 +3,8 @@ import Home from './pages/Home';
 import Posts from './pages/Posts';
 
 function App() {
+
+  
   return (
     <Router>
       <div className="App">
